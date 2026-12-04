@@ -1,0 +1,4 @@
+Version 2
+Investment, observed employment and linked Federal fiscal accounts
+Research release — 3 December 2026
+Both full-sample and holdout posteriors pass the stated convergence screen.

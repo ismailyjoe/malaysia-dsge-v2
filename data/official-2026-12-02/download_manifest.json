@@ -1,0 +1,50 @@
+[
+  {
+    "series": "real",
+    "url": "https://storage.dosm.gov.my/gdp/gdp_qtr_real_sa_demand.csv",
+    "sha256": "874e99eaf7e0a5289db4d041c28e413ee52f4c6762beb24499e26e8d9ba6059d",
+    "retrieved_utc": "2026-12-02T09:55:51.639768+00:00"
+  },
+  {
+    "series": "nominal",
+    "url": "https://storage.dosm.gov.my/gdp/gdp_qtr_nominal_demand.csv",
+    "sha256": "e6db5f655fcff8af90124195c4df0ae27b2bd69cec50392f5b7a6165afb6aca0",
+    "retrieved_utc": "2026-12-02T09:55:51.086192+00:00"
+  },
+  {
+    "series": "prices",
+    "url": "https://storage.dosm.gov.my/cpi/cpi_2d.csv",
+    "sha256": "5cef1d38f385e696ce4edb8711fc3f677fc308c87fe491a29c67f333f0ea6760",
+    "retrieved_utc": "2026-12-02T09:55:51.301924+00:00"
+  },
+  {
+    "series": "exchange",
+    "url": "https://storage.data.gov.my/finsector/exr/monthly.csv",
+    "sha256": "259d9e79702e8ab5591bb76c48ea302c07a30fd10fed273a398f1601fa527f93",
+    "retrieved_utc": "2026-12-02T09:55:44.860877+00:00"
+  },
+  {
+    "series": "foreign_gdp",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1",
+    "sha256": "594247814923b76d0e9bc868d8e4f8c7fe67c7353cb6f98230c031690c23f6aa",
+    "retrieved_utc": "2026-12-02T09:55:43.681625+00:00"
+  },
+  {
+    "series": "foreign_cpi",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
+    "sha256": "c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde",
+    "retrieved_utc": "2026-12-02T09:55:43.391681+00:00"
+  },
+  {
+    "series": "foreign_rate",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+    "sha256": "7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849",
+    "retrieved_utc": "2026-12-02T09:55:43.372428+00:00"
+  },
+  {
+    "series": "opr",
+    "url": "https://www.bnm.gov.my/opr-decision-and-statement",
+    "sha256": "778aa717ecc0702e0028a84168166309deda8f59ad88a0c3b92e8b397dc351c9",
+    "source_note": "Bundled published BNM decisions through 5 November 2026. This covers the 2026 Q3 estimation end date."
+  }
+]

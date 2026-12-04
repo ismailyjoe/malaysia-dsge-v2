@@ -1,0 +1,65 @@
+{
+  "new_series": "DOSM real private final consumption expenditure, seasonally adjusted",
+  "expenditure_code": "e1",
+  "series_filter": "abs",
+  "growth": "100 * diff(log(value))",
+  "vintage": "same snapshot as original model, downloaded 2026-12-02",
+  "lookup_verified": "data/gdp_lookup.csv",
+  "files": [
+    {
+      "file": "data/bnm_opr_history.csv",
+      "sha256": "778aa717ecc0702e0028a84168166309deda8f59ad88a0c3b92e8b397dc351c9",
+      "bytes": 452
+    },
+    {
+      "file": "data/gdp_lookup.csv",
+      "sha256": "ca3ba2dcbe5eb455de8d54105091be9a0c9d4d6514e12376812633b7875d09a2",
+      "bytes": 12680
+    },
+    {
+      "file": "data/official-2026-12-02/download_manifest.json",
+      "sha256": "ab8ada28de046390dfdd31612ef1b11db4909cae536926c694cf4f0bf2eac8db",
+      "bytes": 2005
+    },
+    {
+      "file": "data/official-2026-12-02/exchange.csv",
+      "sha256": "259d9e79702e8ab5591bb76c48ea302c07a30fd10fed273a398f1601fa527f93",
+      "bytes": 348490
+    },
+    {
+      "file": "data/official-2026-12-02/foreign_cpi.csv",
+      "sha256": "c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde",
+      "bytes": 17782
+    },
+    {
+      "file": "data/official-2026-12-02/foreign_gdp.csv",
+      "sha256": "594247814923b76d0e9bc868d8e4f8c7fe67c7353cb6f98230c031690c23f6aa",
+      "bytes": 6548
+    },
+    {
+      "file": "data/official-2026-12-02/foreign_rate.csv",
+      "sha256": "7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849",
+      "bytes": 13991
+    },
+    {
+      "file": "data/official-2026-12-02/nominal.csv",
+      "sha256": "e6db5f655fcff8af90124195c4df0ae27b2bd69cec50392f5b7a6165afb6aca0",
+      "bytes": 25117
+    },
+    {
+      "file": "data/official-2026-12-02/opr.csv",
+      "sha256": "778aa717ecc0702e0028a84168166309deda8f59ad88a0c3b92e8b397dc351c9",
+      "bytes": 452
+    },
+    {
+      "file": "data/official-2026-12-02/prices.csv",
+      "sha256": "5cef1d38f385e696ce4edb8711fc3f677fc308c87fe491a29c67f333f0ea6760",
+      "bytes": 149271
+    },
+    {
+      "file": "data/official-2026-12-02/real.csv",
+      "sha256": "874e99eaf7e0a5289db4d041c28e413ee52f4c6762beb24499e26e8d9ba6059d",
+      "bytes": 16097
+    }
+  ]
+}

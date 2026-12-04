@@ -1,0 +1,100 @@
+{
+  "retrieved": "2026-12-03",
+  "fiscal_cutoff": "2026 Q2",
+  "macro_employment_cutoff": "2026 Q3",
+  "files": [
+    {
+      "path": "data/bnm_opr_history.csv",
+      "sha256": "778aa717ecc0702e0028a84168166309deda8f59ad88a0c3b92e8b397dc351c9"
+    },
+    {
+      "path": "data/extension/debt.csv",
+      "sha256": "876fef912cc1fde5833950a4fe5cbbc99d948d1b2802da71659496364148ea4d"
+    },
+    {
+      "path": "data/extension/development.csv",
+      "sha256": "a25ffabd25bf3089984455c6c369f33071bc08948d5a2c6b9ad759b43b374723"
+    },
+    {
+      "path": "data/extension/employment.csv",
+      "sha256": "5b8450a8753abe1803f1fb5c3199d3f9215e96176195751271b526fde14ffe03"
+    },
+    {
+      "path": "data/extension/finance.csv",
+      "sha256": "33273ba6a72d020b22e0181103d04c40fb57339aa18018a138ba98d63eac6ff2"
+    },
+    {
+      "path": "data/extension/fiscal_lookup.csv",
+      "sha256": "bfa212f248f9bc2e909a9d1c3408f48be32262cb07901af39aa83593e9f7242b"
+    },
+    {
+      "path": "data/extension/gdp_lookup.csv",
+      "sha256": "ca3ba2dcbe5eb455de8d54105091be9a0c9d4d6514e12376812633b7875d09a2"
+    },
+    {
+      "path": "data/extension/investment.csv",
+      "sha256": "8926e088d30be5d6d64321ba275f24938633ef89538dd7053502c900a09b18bd"
+    },
+    {
+      "path": "data/extension/operating.csv",
+      "sha256": "1c9b81616bda2f90b97a3fbfb809eaa5cf71bcedbcdd2edabe992c74374165f6"
+    },
+    {
+      "path": "data/extension/real_nsa.csv",
+      "sha256": "099ef41233d5a8d40ad61414e8dc1536a5f9a511663a5b75350cb3d7f78ece5a"
+    },
+    {
+      "path": "data/extension/revenue.csv",
+      "sha256": "194cecbe33072c65b321d0b9c52f438d98e692b33d6a4363a448112a3b57203c"
+    },
+    {
+      "path": "data/gdp_lookup.csv",
+      "sha256": "ca3ba2dcbe5eb455de8d54105091be9a0c9d4d6514e12376812633b7875d09a2"
+    },
+    {
+      "path": "data/official-2026-12-02/exchange.csv",
+      "sha256": "259d9e79702e8ab5591bb76c48ea302c07a30fd10fed273a398f1601fa527f93"
+    },
+    {
+      "path": "data/official-2026-12-02/foreign_cpi.csv",
+      "sha256": "c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde"
+    },
+    {
+      "path": "data/official-2026-12-02/foreign_gdp.csv",
+      "sha256": "594247814923b76d0e9bc868d8e4f8c7fe67c7353cb6f98230c031690c23f6aa"
+    },
+    {
+      "path": "data/official-2026-12-02/foreign_rate.csv",
+      "sha256": "7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849"
+    },
+    {
+      "path": "data/official-2026-12-02/nominal.csv",
+      "sha256": "e6db5f655fcff8af90124195c4df0ae27b2bd69cec50392f5b7a6165afb6aca0"
+    },
+    {
+      "path": "data/official-2026-12-02/opr.csv",
+      "sha256": "778aa717ecc0702e0028a84168166309deda8f59ad88a0c3b92e8b397dc351c9"
+    },
+    {
+      "path": "data/official-2026-12-02/prices.csv",
+      "sha256": "5cef1d38f385e696ce4edb8711fc3f677fc308c87fe491a29c67f333f0ea6760"
+    },
+    {
+      "path": "data/official-2026-12-02/real.csv",
+      "sha256": "874e99eaf7e0a5289db4d041c28e413ee52f4c6762beb24499e26e8d9ba6059d"
+    }
+  ],
+  "extension_sources": {
+    "finance": "https://storage.data.gov.my/publicadmin/federal_finance_qtr.csv",
+    "revenue": "https://storage.data.gov.my/publicadmin/federal_finance_qtr_revenue.csv",
+    "operating": "https://storage.data.gov.my/publicadmin/federal_finance_qtr_oe.csv",
+    "development": "https://storage.data.gov.my/publicadmin/federal_finance_qtr_de.csv",
+    "debt": "https://storage.data.gov.my/publicadmin/federal_finance_qtr_debt_mat.csv",
+    "employment": "https://storage.dosm.gov.my/labour/lfs_qtr.csv",
+    "investment": "https://storage.dosm.gov.my/gdp/gdp_qtr_real_demand_sub.csv",
+    "real_nsa": "https://storage.dosm.gov.my/gdp/gdp_qtr_real_demand.csv",
+    "fiscal_lookup": "https://storage.data.gov.my/publicadmin/federal_finance_lookup.csv",
+    "gdp_lookup": "https://storage.dosm.gov.my/gdp/gdp_lookup.csv"
+  },
+  "coverage_note": "Original macro snapshot: 2 December 2026; extensions: 3 December 2026. Fiscal data are preliminary through 2026 Q2; macro/employment through 2026 Q3."
+}
