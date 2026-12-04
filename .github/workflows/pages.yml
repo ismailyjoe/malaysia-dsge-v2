@@ -1,0 +1,22 @@
+name: Deploy DSGE model to GitHub Pages
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'README.md'
+
+concurrency:
+  group: dsge-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    uses: posit-dev/r-shinylive/.github/workflows/deploy-app.yaml@d8ff6c7738b77fc1d14301426dc69c4b1d501ead
+    with:
+      shinylive-version: shinylive
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
